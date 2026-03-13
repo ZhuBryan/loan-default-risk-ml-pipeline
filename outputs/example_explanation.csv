@@ -1,0 +1,31 @@
+feature,feature_label,value,local_weight,contribution,absolute_contribution
+documented_income_missing,Missing documented income,1.0,0.24522685,0.5928569,0.5928569
+affordability_tight,Loan exceeds 30% of stated income,1.0,0.21435969,0.21280915,0.21280915
+num_documents_submitted,Documents submitted,0,-0.10741684,0.2014292,0.2014292
+loan_to_documented_income,Loan-to-documented-income ratio,1.7064846416382253,-0.09782997,-0.17923278,0.17923278
+affordability_very_tight,Loan exceeds 45% of stated income,1.0,-0.07398349,-0.10709748,0.10709748
+high_burn_rate,High burn-rate flag,0.0,0.16810295,-0.08657096,0.08657096
+documented_income_filled,Documented monthly income,879.0,-0.046448853,0.081350446,0.081350446
+bank_balance_to_loan,Bank balance to loan ratio,0.716,-0.11047042,0.06896598,0.06896598
+bank_ending_balance,Bank ending balance,1074.0,-0.08824529,0.062055048,0.062055048
+loan_to_stated_income,Loan-to-stated-income ratio,1.7064846416382253,-0.023859572,-0.05031682,0.05031682
+bank_has_overdrafts_f,Has overdrafts,0.0,0.10655762,-0.046612274,0.046612274
+bank_balance_to_income,Bank balance to income ratio,1.2218430034129693,-0.062565945,-0.045834627,0.045834627
+verified_income_ratio,Documented-to-stated income ratio,1.0,0.10420638,0.037214775,0.037214775
+low_balance_flag,Low bank balance flag,0.0,0.07282789,-0.031750355,0.031750355
+employment_self_employed,Employment: self employed,0.0,-0.036864307,0.024415258,0.024415258
+income_gap_pct,Income gap percent,0.0,-0.064113446,0.022896558,0.022896558
+missing_docs_x_overdraft,Missing docs plus overdrafts,0.0,0.14846149,-0.021675395,0.021675395
+employment_employed,Employment: employed,1.0,-0.02378112,-0.019534886,0.019534886
+stated_monthly_income,Stated monthly income,879.0,0.008655479,-0.016580565,0.016580565
+bank_has_consistent_deposits_f,Consistent deposits,1.0,-0.022447577,-0.016481875,0.016481875
+overdraft_x_high_burn,Overdrafts plus high burn rate,0.0,0.09387784,-0.016234772,0.016234772
+monthly_withdrawals,Monthly withdrawals,465.0,-0.010386275,0.015102241,0.015102241
+unemployed_x_low_balance,Unemployed plus low balance,0.0,0.09197225,-0.011512414,0.011512414
+employment_unemployed,Employment: unemployed,0.0,0.029601805,-0.009757463,0.009757463
+loan_amount,Requested loan amount,1500,0.14349684,-0.008948024,0.008948024
+large_income_mismatch,Large income mismatch flag,0.0,0.03708544,-0.007827556,0.007827556
+monthly_deposits,Monthly deposits,748.0,-0.0036428282,0.0064902585,0.0064902585
+net_cash_flow_to_income,Net cash flow to income ratio,0.32195676905574516,-0.07614333,0.0057586906,0.0057586906
+withdrawal_to_deposit_ratio,Withdrawal-to-deposit ratio,0.6216577540106952,0.046525292,0.0005162872,0.0005162872
+net_cash_flow,Monthly net cash flow,283.0,-0.00017199107,0.00020161911,0.00020161911

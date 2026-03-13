@@ -1,0 +1,31 @@
+feature,feature_label,importance
+affordability_tight,Loan exceeds 30% of stated income,0.035146860109522796
+documented_income_missing,Missing documented income,0.02522580186330987
+loan_amount,Requested loan amount,0.01699736860820711
+missing_docs_x_overdraft,Missing docs plus overdrafts,0.0074887988052058764
+bank_has_overdrafts_f,Has overdrafts,0.0072896664533105724
+employment_unemployed,Employment: unemployed,0.005106322452172685
+employment_employed,Employment: employed,0.004921413839698463
+documented_income_filled,Documented monthly income,0.0040110945167484814
+monthly_withdrawals,Monthly withdrawals,0.0037479553374582418
+monthly_deposits,Monthly deposits,0.0020055472583742294
+num_documents_submitted,Documents submitted,0.001834862385321112
+verified_income_ratio,Documented-to-stated income ratio,0.0015574994666097465
+stated_monthly_income,Stated monthly income,0.0011947941113718663
+high_burn_rate,High burn-rate flag,0.0011521228931085758
+loan_to_stated_income,Loan-to-stated-income ratio,0.0007680819287390727
+bank_ending_balance,Bank ending balance,0.00036270535523790225
+bank_balance_to_loan,Bank balance to loan ratio,0.0002560273095796761
+unemployed_x_low_balance,Unemployed plus low balance,-0.00017068487305313962
+affordability_very_tight,Loan exceeds 45% of stated income,-0.0003129222672640708
+bank_has_consistent_deposits_f,Consistent deposits,-0.0007680819287390506
+employment_self_employed,Employment: self employed,-0.0007680819287390727
+large_income_mismatch,Large income mismatch flag,-0.0008320887561339863
+low_balance_flag,Low bank balance flag,-0.0021620083920062426
+net_cash_flow_to_income,Net cash flow to income ratio,-0.0024607069198492094
+net_cash_flow,Monthly net cash flow,-0.0027025104900078255
+bank_balance_to_income,Bank balance to income ratio,-0.0028660834933503577
+withdrawal_to_deposit_ratio,Withdrawal-to-deposit ratio,-0.0034919280278785216
+loan_to_documented_income,Loan-to-documented-income ratio,-0.003534599246141812
+income_gap_pct,Income gap percent,-0.004935637579119545
+overdraft_x_high_burn,Overdrafts plus high burn rate,-0.00861958608918285

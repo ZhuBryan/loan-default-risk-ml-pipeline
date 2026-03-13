@@ -1,0 +1,63 @@
+{
+  "artifact_version": 1,
+  "model_name": "MLP challenger",
+  "feature_names": [
+    "stated_monthly_income",
+    "documented_income_filled",
+    "documented_income_missing",
+    "verified_income_ratio",
+    "income_gap_pct",
+    "large_income_mismatch",
+    "loan_amount",
+    "loan_to_stated_income",
+    "loan_to_documented_income",
+    "affordability_tight",
+    "affordability_very_tight",
+    "bank_ending_balance",
+    "bank_balance_to_loan",
+    "bank_balance_to_income",
+    "low_balance_flag",
+    "bank_has_overdrafts_f",
+    "bank_has_consistent_deposits_f",
+    "monthly_withdrawals",
+    "monthly_deposits",
+    "withdrawal_to_deposit_ratio",
+    "high_burn_rate",
+    "net_cash_flow",
+    "net_cash_flow_to_income",
+    "num_documents_submitted",
+    "employment_employed",
+    "employment_self_employed",
+    "employment_unemployed",
+    "missing_docs_x_overdraft",
+    "overdraft_x_high_burn",
+    "unemployed_x_low_balance"
+  ],
+  "thresholds": {
+    "approve_threshold": 0.39124999999999993,
+    "deny_threshold": 0.7153473467203187
+  },
+  "selection_reason": "Chose MLP challenger because it had the strongest validation F1 and default recall under the business-aware threshold policy. I kept interpretability by pairing it with global permutation importance and applicant-level local attributions.",
+  "baseline_test": {
+    "precision": 0.4052631578947368,
+    "recall": 0.7064220183486238,
+    "f1": 0.5150501672240803,
+    "auc_roc": 0.6933006187326648,
+    "false_positive_rate": 0.437984496124031,
+    "false_negative_rate": 0.29357798165137616,
+    "approval_rate": 0.4822888283378747,
+    "intervention_rate": 0.5177111716621253,
+    "policy": "baseline"
+  },
+  "model_test": {
+    "precision": 0.4484536082474227,
+    "recall": 0.7981651376146789,
+    "f1": 0.5742574257425742,
+    "auc_roc": 0.7317047151696181,
+    "false_positive_rate": 0.41472868217054265,
+    "false_negative_rate": 0.2018348623853211,
+    "approval_rate": 0.4713896457765667,
+    "intervention_rate": 0.5286103542234333,
+    "policy": "model"
+  }
+}

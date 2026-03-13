@@ -1,0 +1,1 @@
+APP-1332 was assigned a 69.5% default probability. The main risk drivers were documented income is missing; loan request is above the 30% affordability comfort line; no documents were submitted. It stayed in manual review instead of auto-deny because the applicant is employed; stated monthly income is $879.
