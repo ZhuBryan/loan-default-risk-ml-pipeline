@@ -120,7 +120,7 @@ The take-home asks for:
 - a Loom video under 10 minutes
 - the generated CSV committed in the repo
 
-This repo includes all three. I also added `LOOM_TALK_TRACK.md` as a recording outline so the walkthrough stays inside the requested structure.
+This repo includes all three.
 
 ## What I Would Do With More Time
 
@@ -129,3 +129,4 @@ If I had another iteration, I would spend it on:
 - a more principled treatment of `ongoing` applications, likely with delayed-label or survival-style framing
 - a deeper fairness mitigation pass, especially on the unemployed segment
 - production monitoring for drift, calibration, approval rates, and group-wise outcomes
+
